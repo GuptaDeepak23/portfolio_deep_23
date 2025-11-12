@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import Portfolio from './pages/Portfolio';
+import { Toaster } from './components/ui/toaster';
 import './App.css';
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
             <Route path="/" element={<Portfolio />} />
           </Routes>
         </BrowserRouter>
+        <Toaster />
       </div>
     </ThemeProvider>
   );
