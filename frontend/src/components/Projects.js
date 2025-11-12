@@ -70,7 +70,12 @@ const Projects = () => {
                   <CardTitle className="text-xl text-gray-900 dark:text-white">
                     {project.title}
                   </CardTitle>
-                  <CardDescription className="text-gray-600 dark:text-gray-400 min-h-[60px]">
+                  {project.client && (
+                    <p className="text-sm font-semibold text-cyan-600 dark:text-cyan-400 mt-1">
+                      Deployed at {project.client}
+                    </p>
+                  )}
+                  <CardDescription className="text-gray-600 dark:text-gray-400 min-h-[60px] mt-2">
                     {project.description}
                   </CardDescription>
                 </CardHeader>
