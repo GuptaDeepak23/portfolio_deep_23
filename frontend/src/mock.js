@@ -80,32 +80,5 @@ export const portfolioData = {
     backend: ["Firebase", "REST APIs"],
     tools: ["n8n", "Git", "Docker", "Netlify"],
     ai: ["AI Integration", "Cursor", "Lovable AI", "Bolt AI"]
-  },
-
-  testimonials: [
-    {
-      id: 1,
-      name: "Sarah Johnson",
-      position: "Product Manager",
-      company: "TechCorp",
-      text: "Deepak delivered an exceptional meeting room management system. His attention to detail and ability to integrate complex features seamlessly was impressive.",
-      rating: 5
-    },
-    {
-      id: 2,
-      name: "Michael Chen",
-      position: "CTO",
-      company: "StartupHub",
-      text: "Working with Deepak was a great experience. He built our visitor management system with incredible speed and quality. Highly recommended!",
-      rating: 5
-    },
-    {
-      id: 3,
-      name: "Priya Sharma",
-      position: "Founder",
-      company: "FoodTech Solutions",
-      text: "The AI-powered food authenticator exceeded our expectations. Deepak's expertise in both frontend and AI integration is remarkable.",
-      rating: 5
-    }
-  ]
+  }
 };
