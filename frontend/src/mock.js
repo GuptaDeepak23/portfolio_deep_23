@@ -34,7 +34,7 @@ export const portfolioData = {
       category: "Enterprise",
       description: "Real-time visitor tracking system with advanced dashboards and seamless API integration.",
       technologies: ["React.js", "TypeScript", "REST APIs", "Dashboard"],
-      client: "JPMorgan",
+      client: "Multiple Clients",
       featured: true
     },
     {
@@ -43,7 +43,7 @@ export const portfolioData = {
       category: "Web App",
       description: "Interactive food ordering platform with responsive design and live API integration.",
       technologies: ["React.js", "Tailwind CSS", "REST APIs"],
-      client: "Theatre",
+      client: "JPMorgan",
       featured: true
     },
     {
@@ -52,7 +52,7 @@ export const portfolioData = {
       category: "Project Management",
       description: "Project management platform inspired by Jira, with AI-powered ticket handling.",
       technologies: ["React.js", "AI Integration", "REST APIs"],
-      client: "Enterprise Client",
+      client: "Mosil Lubrications",
       featured: true
     },
     {
@@ -61,7 +61,7 @@ export const portfolioData = {
       category: "AI Solution",
       description: "AI-based website that analyzes test-tube food samples and detects metals or impurities by color recognition.",
       technologies: ["React.js", "AI/ML", "Computer Vision"],
-      client: "Research Lab",
+      client: "Theatre",
       featured: true
     },
     {
