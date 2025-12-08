@@ -85,18 +85,18 @@ const Hero = () => {
             >
               View My Work
             </Button>
-            <Button
+            {/* <Button
               onClick={() => {
                 const link = document.createElement('a');
                 link.href = personal.resumeUrl;
-                link.download = 'Deepak_Gupta_Resume.pdf';
+                link.download = './portfolieveloper1.pdf.pdf';
                 link.click();
               }}
               variant="outline"
               className="border-gray-300 dark:border-gray-700 hover:border-cyan-600 dark:hover:border-cyan-400 px-8 py-6 text-lg hover:scale-105 transition-all duration-300"
             >
               Download Resume
-            </Button>
+            </Button> */}
           </div>
         </div>
 
